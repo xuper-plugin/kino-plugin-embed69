@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.0
+
+- Telegram (std 1.12.0), behind the owner's remote switch: a welcome picture once per device (TV: QR; phone: tap or Join) and a Telegram floating button on the home
+
 ## 1.7.1
 
 - The catalog door also lists a series' episodes, for the author's other plugins (std 1.10.1)

@@ -1,7 +1,7 @@
 {
   "id": "embed69",
   "name": "Embed 69",
-  "version": "1.7.2",
+  "version": "1.8.0",
   "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -163,7 +163,7 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "445a813a6c130be6ba15a9df22c042a745b04dd3cbf0530626cf7e536b46ac11e20e2ad08aa906a85e3dffbc89fb0db129b211b1adcb034ee6886dc3e448760a"
+    "value": "205ec963e8b439d44f0cf420615fc8ab069db644a89703c68eb5757b65c69cb11713da24c3dc5ecfbf0162a41c12dc07ecfaedfd2b094ee1867dbfac9e0aca0b"
   },
   "bundles": [
     "xuper-plugin/kino-plugin-kino-resolver"
